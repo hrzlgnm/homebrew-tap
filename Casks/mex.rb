@@ -2,11 +2,11 @@
 # SPDX-License-Identifier: MIT-0
 
 cask "mex" do
-  version "2.2.0"
+  version "2.3.0"
   arch arm: "aarch64", intel: "x86_64"
 
-  sha256 arm:   "639178e00d753b9133368fcb41ac21c7f6e8427da5b2d937542c9137b79a2429",
-         intel: "b532489b3ddb424f71b331793c231726349ec2604e8d55fbdce7f2e60998d7aa"
+  sha256 arm:   "70abecad202c742e5c0297d0bcbad577f042760e476c4e9bfa9b2e4e18d9f116",
+         intel: "713cebf8f08911cd5436321aa33ece4a2dd8b5ce69b75c791249a229a6317d45"
 
   url "https://github.com/hrzlgnm/mex/releases/download/v#{version}/mex-v#{version}-macOS-#{arch}.dmg"
   name "mex"
