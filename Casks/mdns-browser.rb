@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: MIT-0
 
 cask "mdns-browser" do
-  version "2.10.0"
-  sha256 "fc843349768aad916405bcd38449dbae8c7077e8c8f10cded1bacf1dfbacddd9"
+  version "2.10.1"
+  sha256 "35135b83f97ab47660fbc50de9a0dc8400b96b4409066ec4232fdaf0f9105a4b"
 
   url "https://github.com/hrzlgnm/mdns-browser/releases/download/v#{version}/mdns-browser_#{version}_universal.dmg"
   name "mDNS Browser"
