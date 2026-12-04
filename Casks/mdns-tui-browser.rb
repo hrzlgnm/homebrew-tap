@@ -2,11 +2,11 @@
 # SPDX-License-Identifier: MIT-0
 
 cask "mdns-tui-browser" do
-  version "1.48.1"
+  version "1.49.0"
   arch arm: "aarch64", intel: "x86_64"
 
-  sha256 arm:   "1d4337b93b039b86cb8cc33057e994adce3d84b4778ce61a289162fff9f8438a",
-         intel: "29dc171985d6d73a619653e754ea81ea1c9aa02da655f105ddb68cf2be2680f8"
+  sha256 arm:   "4eeacc8600e698a8b3e4ebef129b0e41b14f1e0e1b842dba44d59b41faae9271",
+         intel: "8d7f625575d2ab9b42ff74e69795d98b40dd6b6cfc5b6c49b3541db57e883044"
 
   url "https://github.com/hrzlgnm/mdns-tui-browser/releases/download/v#{version}/mdns-tui-browser-v#{version}-macOS-#{arch}.dmg"
   name "mdns-tui-browser"
