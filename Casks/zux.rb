@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: MIT-0
 
 cask "zux" do
-  version "1.26.0"
-  sha256 "193908b5cfb567d24b4493a9b59110c7c9d92839734dde993f31b85e1befce22"
+  version "1.27.0"
+  sha256 "c7432963cfde4e87ed0bc41dd6af21192d31ba952b2d1ce28af29ad2759b6496"
 
   url "https://github.com/hrzlgnm/zux/releases/download/v#{version}/zux_#{version}_universal.dmg"
   name "zux"
